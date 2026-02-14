@@ -1,0 +1,7 @@
+crewai
+google-generativeai
+streamlit
+duckduckgo-search
+python-dotenv
+litellm
+crewai[google-genai]
