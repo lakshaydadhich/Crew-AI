@@ -1,0 +1,24 @@
+[project]
+name = "crew_demo_yaml"
+version = "0.1.0"
+description = "crew-demo-yaml using crewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[tools]==1.9.3"
+]
+
+[project.scripts]
+crew_demo_yaml = "crew_demo_yaml.main:run"
+run_crew = "crew_demo_yaml.main:run"
+train = "crew_demo_yaml.main:train"
+replay = "crew_demo_yaml.main:replay"
+test = "crew_demo_yaml.main:test"
+run_with_trigger = "crew_demo_yaml.main:run_with_trigger"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "crew"

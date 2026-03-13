@@ -1,0 +1,17 @@
+report_generation_task:
+  description: >
+    Generate a detailed report on {topic} using the report generator agent.
+  expected_output: >
+    A comprehensive report on {topic} that includes current and future trends, presented in a simple and engaging manner with relevant analogies.
+  agents:
+    - report_generator
+
+
+blog_task:  
+  description: >
+    Write a detailed blog post on {topic} using the blog writer agent.
+  expected_output: >
+    An informative and engaging blog post on {topic} that covers multiple dimensions of the topic,
+    including current and future trends, and is easy to read with good analogies where applicable.
+  agents: 
+    - blog_writer
